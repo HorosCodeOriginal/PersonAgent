@@ -1,14 +1,17 @@
-# MausBot Arbeitsbereich (`mausbot/`)
+# MausBot – Bot-Anweisungen & Personas (`mausbot/`)
 
-Dieser Ordner ist der dedizierte Arbeits- und Übergabebereich für **MausBot** im öffentlichen Repository `HorosCodeOriginal/PersonAgent`.
+Dieser Ordner enthält die **verbindlichen Bot-Anweisungen** und **Bot-Personas** für **MausBot** im Repository `HorosCodeOriginal/PersonAgent`.
 
-## Struktur
+## Inhalt
 
-- `mausbot/inbox/` – Aufgaben, Briefings und Anweisungen für MausBot.
-- `mausbot/outbox/` – Ergebnisse, Entwürfe und Statusberichte von MausBot.
+- [`ANWEISUNG.md`](./ANWEISUNG.md) – Zentrale System- und Arbeitsanweisung für MausBot (Rolle, Wahrnehmungs-Gate, Guardrails, UI-Invarianten, Repo-Regeln).
+- [`personas/`](./personas/README.md) – Direkt ladbare Bot-Personas für alle fünf HorosCode-Denktypen:
+  - [`sensory_shield.md`](./personas/sensory_shield.md) – **Reizschutz** (Standard-Solo-Tester-Profil)
+  - [`visual_spatial.md`](./personas/visual_spatial.md) – **Visuell-räumlich**
+  - [`auditory_cadence.md`](./personas/auditory_cadence.md) – **Auditive Kadenz**
+  - [`detail_control.md`](./personas/detail_control.md) – **Detail-Kontrolle**
+  - [`associative_focus.md`](./personas/associative_focus.md) – **Assoziativer Fokus**
 
-## Verbindliche Regeln (öffentliches Repository)
+## Referenz
 
-1. **Keine sensiblen Daten:** Niemals Tokens, API-Keys, Passwörter, Webhook-Secrets, interne Bot-IDs, private Kontakte, E-Mail-Entwürfe oder personenbezogene Daten Dritter committen.
-2. **HorosCode-Leitplanken:** Keine medizinischen Diagnosen, Therapie- oder Heilversprechen, keine erfundenen Zahlen, keine unbestätigten Förder- oder Partnerzusagen.
-3. **Saubere Übergaben:** Änderungen mit klaren Commit-Nachrichten oder per Pull Request einreichen; die bestehende Projekt-Dokumentation unter `docs/` nur nach ausdrücklicher Anweisung verändern.
+Vollständige Skill-Spezifikation (Onboarding-Fragen, Scoring-Matrix, Konfliktauflösung, Test-Time-Alignment): [`docs/skill/wahrnehmung-skill-v1.1.md`](../docs/skill/wahrnehmung-skill-v1.1.md).
